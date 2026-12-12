@@ -1,0 +1,10 @@
+{
+  "game": "Emberbound Atlas",
+  "viewport": { "width": 1280, "height": 800 },
+  "shots": [
+    { "file": "screenshots/1-combat.jpg", "url": "/?shot=combat&seed=20261212", "shows": "Elite combat: hand of cards, Energy orb, deck/discard piles, enemy intents, statuses, relics and tonics" },
+    { "file": "screenshots/2-map.jpg", "url": "/?shot=map&seed=20261212", "shows": "Branching 15-floor atlas map with legend, reachable rooms and deck summary" },
+    { "file": "screenshots/3-reward.jpg", "url": "/?shot=reward&seed=20261212", "shows": "Elite reward draft: choose 1 of 3 cards, gold, tonic and relic" },
+    { "file": "screenshots/4-boss.jpg", "url": "/?shot=boss&seed=20261212", "shows": "Boss fight vs the Hollow Cartographer with charge intent, powers in play and upgraded cards" }
+  ]
+}
